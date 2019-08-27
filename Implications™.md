@@ -1,0 +1,6 @@
+# 💯 Functionality 💯 
+My games loads quickly as shown in my Castify video when I restart the game, the game has no game breaking errors that negatively effect the User's experience. There is nothing useless on any of the forms making sure that there is nothing confusing for those playing the game. The on screen controls help make the game function at all times so no-one gets confused and the help button the main menu gives a small amount of technique support
+# 💯 Aesthetics 💯 
+The game has simple aesthetics so make sure the user is not confused by too many colours or things happening at once given the ability to work with someone with much more forgiving art skills than I however, I would have raised the quality of the art so that it could be more appealing to the user. 
+# 💯 End User 💯 
+The game achieves it's goal of creating a fun experience for the user, with a suitable reading level for the target audience making sure it does not impede the user's ability to play the game although there could be more warnings to make sure the player realizes what will happen till the next turn. The game appeals to the right demographic as any highschool student could play the game. The game is also accessible to the right devices, namely a PC
